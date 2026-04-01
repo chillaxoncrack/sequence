@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sequence — The Fashion Boutique | Gurugram</title>
+<meta name="description" content="Bespoke tailoring and couture fashion boutique in Gurugram. Bridal blouses, suits, lehengas, and saree conversions by Simran.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <svg class="loader-logo" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+      <text x="50%" y="30" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="22" fill="#B8945A" font-weight="300" letter-spacing="6">SEQUENCE</text>
+    </svg>
+    <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav id="nav">
+  <a href="#home" class="nav-logo" data-scroll>
+    <span class="logo-main">Sequence</span>
+    <span class="logo-sub">The Fashion Boutique</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services" data-scroll>Services</a></li>
+    <li><a href="#about" data-scroll>Atelier</a></li>
+    <li><a href="#process" data-scroll>Process</a></li>
+    <li><a href="#reviews" data-scroll>Reviews</a></li>
+    <li><a href="#contact" data-scroll>Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="/whatsapp" target="_blank" class="nav-wa" title="WhatsApp us">
+      <svg viewBox="0 0 24 24" width="18" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+    <a href="#booking" class="nav-cta" data-scroll>Book Appointment</a>
+  </div>
+  <button class="nav-burger" id="navBurger" aria-label="Menu">
+    <span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#services" class="mobile-link" data-scroll>Services</a></li>
+    <li><a href="#about" class="mobile-link" data-scroll>Atelier</a></li>
+    <li><a href="#process" class="mobile-link" data-scroll>Process</a></li>
+    <li><a href="#reviews" class="mobile-link" data-scroll>Reviews</a></li>
+    <li><a href="#contact" class="mobile-link" data-scroll>Contact</a></li>
+    <li><a href="#booking" class="mobile-link btn-gold-mobile" data-scroll>Book Appointment</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg-text">SEQUENCE</div>
+  <div class="hero-left">
+    <p class="hero-eyebrow reveal">Bespoke Couture · Gurugram</p>
+    <h1 class="hero-title reveal delay-1">
+      Where every<br>stitch tells<br><em>your story.</em>
+    </h1>
+    <p class="hero-sub reveal delay-2">
+      Precision tailoring and handcrafted couture from the heart of Gurugram. Bridal blouses, bespoke suits, lehengas — made entirely for you.
+    </p>
+    <div class="hero-ctas reveal delay-3">
+      <a href="#booking" class="btn-primary" data-scroll>Book a Consultation</a>
+      <a href="/whatsapp" target="_blank" class="btn-wa">
+        <svg viewBox="0 0 24 24" width="16" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Us
+      </a>
+    </div>
+    <div class="hero-stats reveal delay-4">
+      <div class="stat">
+        <span class="stat-n">5.0</span>
+        <span class="stat-l">Google Rating</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-n">100%</span>
+        <span class="stat-l">First-fit Accuracy</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-n">Bespoke</span>
+        <span class="stat-l">Every Single Piece</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-card hero-card-1">
+      <div class="hero-card-inner">
+        <svg viewBox="0 0 120 200" width="80" class="garment-svg">
+          <path d="M45 35 C45 35 40 55 35 68 L10 165 L110 165 L85 68 C80 55 75 35 75 35" fill="none" stroke="#B8945A" stroke-width="1.2" opacity="0.7"/>
+          <ellipse cx="60" cy="22" rx="18" ry="14" fill="none" stroke="#B8945A" stroke-width="1" opacity="0.5"/>
+          <path d="M35 90 L85 90" stroke="#B8945A" stroke-width="0.6" opacity="0.35"/>
+          <path d="M22 130 L98 130" stroke="#B8945A" stroke-width="0.6" opacity="0.35"/>
+          <path d="M14 155 L106 155" stroke="#B8945A" stroke-width="0.6" opacity="0.25"/>
+        </svg>
+        <p class="hero-card-label">Bridal Blouses</p>
+      </div>
+    </div>
+    <div class="hero-card hero-card-2">
+      <div class="hero-card-inner">
+        <svg viewBox="0 0 120 200" width="70" class="garment-svg">
+          <path d="M30 20 L15 60 L10 170 L110 170 L105 60 L90 20" fill="none" stroke="#B8945A" stroke-width="1.2" opacity="0.7"/>
+          <path d="M30 20 L60 30 L90 20" fill="none" stroke="#B8945A" stroke-width="1" opacity="0.5"/>
+          <path d="M12 100 L108 100" stroke="#B8945A" stroke-width="0.6" opacity="0.3"/>
+          <path d="M10 140 L110 140" stroke="#B8945A" stroke-width="0.6" opacity="0.3"/>
+        </svg>
+        <p class="hero-card-label">Lehengas</p>
+      </div>
+    </div>
+    <div class="hero-card hero-card-3">
+      <div class="hero-card-inner">
+        <svg viewBox="0 0 120 200" width="65" class="garment-svg">
+          <rect x="25" y="15" width="70" height="90" rx="4" fill="none" stroke="#B8945A" stroke-width="1.2" opacity="0.7"/>
+          <path d="M25 55 L95 55" stroke="#B8945A" stroke-width="0.6" opacity="0.35"/>
+          <rect x="25" y="115" width="70" height="70" rx="2" fill="none" stroke="#B8945A" stroke-width="1" opacity="0.5"/>
+        </svg>
+        <p class="hero-card-label">Suits</p>
+      </div>
+    </div>
+    <div class="hero-map-badge">
+      <svg viewBox="0 0 24 24" width="12" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+      Sector 52, Gurugram
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <div class="marquee-inner" id="marqueeInner">
+      <span class="marquee-item"><span class="m-dot">◆</span> Bridal Blouses</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Bespoke Suits</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Lehenga Finishing</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Saree Conversions</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Corset Blouses</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Pheran Styling</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Timely Delivery</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Perfect Fittings</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Style Consultations</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Bridal Blouses</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Bespoke Suits</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Lehenga Finishing</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Saree Conversions</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Corset Blouses</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Pheran Styling</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Timely Delivery</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Perfect Fittings</span>
+      <span class="marquee-item"><span class="m-dot">◆</span> Style Consultations</span>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <div class="section-head reveal">
+    <p class="eyebrow">What We Create</p>
+    <h2 class="section-title">Crafted with <em>intention,</em><br>delivered with precision.</h2>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="sc-num">01</div>
+      <div class="sc-icon">
+        <svg viewBox="0 0 40 40" width="32" fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M20 5 C20 5 17 12 15 16 L6 36 L34 36 L25 16 C23 12 20 5 20 5Z"/>
+          <ellipse cx="20" cy="4" rx="5" ry="3"/>
+        </svg>
+      </div>
+      <h3 class="sc-name">Bridal Blouses</h3>
+      <p class="sc-desc">Intricately designed blouses for your most important day. Corset cuts, embroidery, and bespoke drapes — each piece is a wearable heirloom.</p>
+    </div>
+    <div class="service-card reveal delay-1">
+      <div class="sc-num">02</div>
+      <div class="sc-icon">
+        <svg viewBox="0 0 40 40" width="32" fill="none" stroke="currentColor" stroke-width="1">
+          <rect x="8" y="6" width="24" height="28" rx="2"/>
+          <path d="M8 18 L32 18"/>
+          <path d="M14 6 L14 18"/>
+          <path d="M26 6 L26 18"/>
+        </svg>
+      </div>
+      <h3 class="sc-name">Suits &amp; Dresses</h3>
+      <p class="sc-desc">Salwar suits, formal dresses, and ethnic coordinates stitched with meticulous finesse. First-fitting accuracy is our standard, not our exception.</p>
+    </div>
+    <div class="service-card reveal delay-2">
+      <div class="sc-num">03</div>
+      <div class="sc-icon">
+        <svg viewBox="0 0 40 40" width="32" fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M8 8 L12 16 L8 34 L32 34 L28 16 L32 8 L20 12 Z"/>
+          <path d="M8 20 L32 20"/>
+        </svg>
+      </div>
+      <h3 class="sc-name">Lehenga &amp; Ethnic Wear</h3>
+      <p class="sc-desc">Pastel lehengas, pheran suits, and regional silhouettes handled with as much artistry as contemporary couture. Complex styles welcomed.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="sc-num">04</div>
+      <div class="sc-icon">
+        <svg viewBox="0 0 40 40" width="32" fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M6 10 Q20 6 34 10 L30 34 Q20 38 10 34 Z"/>
+          <path d="M6 10 Q20 14 34 10"/>
+        </svg>
+      </div>
+      <h3 class="sc-name">Saree Conversions</h3>
+      <p class="sc-desc">Transform a treasured saree into a modern, ready-to-wear garment. The fabric keeps its soul — we give it contemporary structure and ease.</p>
+    </div>
+    <div class="service-card reveal delay-1">
+      <div class="sc-num">05</div>
+      <div class="sc-icon">
+        <svg viewBox="0 0 40 40" width="32" fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="20" cy="12" r="6"/>
+          <path d="M8 36 C8 28 32 28 32 36"/>
+          <path d="M26 15 L34 10"/>
+          <path d="M30 10 L34 10 L34 14"/>
+        </svg>
+      </div>
+      <h3 class="sc-name">Style Consultations</h3>
+      <p class="sc-desc">Simran's creative eye is woven into every appointment. Arrive with a reference, a vague idea, or nothing at all — we guide you from concept to garment.</p>
+    </div>
+    <div class="service-card reveal delay-2">
+      <div class="sc-num">06</div>
+      <div class="sc-icon">
+        <svg viewBox="0 0 40 40" width="32" fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M6 34 L6 10 L20 6 L34 10 L34 34"/>
+          <path d="M14 34 L14 22 L26 22 L26 34"/>
+          <path d="M6 10 L34 10"/>
+        </svg>
+      </div>
+      <h3 class="sc-name">In-Boutique Collection</h3>
+      <p class="sc-desc">Browse our curated seasonal selection of fabrics and ready-to-stitch options — trendy, carefully chosen pieces to build your bespoke wardrobe around.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about-visual">
+    <div class="about-visual-bg"></div>
+    <div class="about-visual-content">
+      <svg viewBox="0 0 180 300" width="130" class="about-dress reveal">
+        <path d="M65 50 C65 50 58 72 52 88 L18 255 L162 255 L128 88 C122 72 115 50 115 50" fill="none" stroke="#B8945A" stroke-width="1.5" opacity="0.6"/>
+        <ellipse cx="90" cy="32" rx="27" ry="20" fill="none" stroke="#B8945A" stroke-width="1.2" opacity="0.5"/>
+        <path d="M48 140 L132 140" stroke="#B8945A" stroke-width="0.8" opacity="0.3"/>
+        <path d="M30 195 L150 195" stroke="#B8945A" stroke-width="0.8" opacity="0.3"/>
+        <path d="M20 235 L160 235" stroke="#B8945A" stroke-width="0.6" opacity="0.2"/>
+      </svg>
+      <div class="about-quote-card">
+        <p class="aq-text">"Wish I could rate more than 5 stars — Simran truly deserves it."</p>
+        <p class="aq-attr">VasavDutta Agarwal · Google Review</p>
+      </div>
+    </div>
+  </div>
+  <div class="about-content">
+    <p class="eyebrow reveal">The Atelier</p>
+    <h2 class="section-title reveal delay-1">Fashion that <em>fits</em><br>who you are.</h2>
+    <p class="about-body reveal delay-2">Sequence was built on a simple belief — that clothing should feel like a second skin, not a compromise. Simran and her team listen before they ever pick up a needle, keeping you close throughout the entire creative journey from first measurement to final fitting.</p>
+    <p class="about-body reveal delay-2">Whether you arrive with a mood board, a vague instinct, or a saree that needs new life — we work with your vision, not against it. That is why clients return. That is why fittings are perfect the first time.</p>
+    <ul class="about-list reveal delay-3">
+      <li>First-fitting precision, every time</li>
+      <li>Timely and committed delivery</li>
+      <li>Friendly, client-first experience</li>
+      <li>Complex styles welcomed without hesitation</li>
+    </ul>
+    <a href="#booking" class="btn-outline reveal delay-4" data-scroll>Book a Consultation</a>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process-section" id="process">
+  <div class="process-top reveal">
+    <p class="eyebrow light">How It Works</p>
+    <h2 class="section-title light">From first visit<br>to <em>final stitch.</em></h2>
+  </div>
+  <div class="process-grid">
+    <div class="process-step reveal">
+      <div class="ps-num">01</div>
+      <div class="ps-line"></div>
+      <h3 class="ps-title">Consultation</h3>
+      <p class="ps-desc">Walk in or book your slot. Simran sits with you to understand your vision, occasion, fabric preferences, and silhouette goals.</p>
+    </div>
+    <div class="process-step reveal delay-1">
+      <div class="ps-num">02</div>
+      <div class="ps-line"></div>
+      <h3 class="ps-title">Design &amp; Measurements</h3>
+      <p class="ps-desc">We sketch the concept, take precise measurements, and lock the design. Your vision becomes a clear and workable blueprint.</p>
+    </div>
+    <div class="process-step reveal delay-2">
+      <div class="ps-num">03</div>
+      <div class="ps-line"></div>
+      <h3 class="ps-title">Crafting</h3>
+      <p class="ps-desc">Our team stitches your garment with meticulous attention. Every seam, every finish, every detail receives individual care and focus.</p>
+    </div>
+    <div class="process-step reveal delay-3">
+      <div class="ps-num">04</div>
+      <div class="ps-line"></div>
+      <h3 class="ps-title">Fitting &amp; Delivery</h3>
+      <p class="ps-desc">Your trial ensures perfection before delivery. Most clients walk out after a single fitting — because we get it right the first time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section" id="reviews">
+  <div class="reviews-head">
+    <div>
+      <p class="eyebrow reveal">Client Stories</p>
+      <h2 class="section-title reveal delay-1">Words from the women<br>who <em>wear</em> us.</h2>
+    </div>
+    <div class="rating-block reveal delay-2">
+      <div class="rating-stars">★ ★ ★ ★ ★</div>
+      <div class="rating-big">5.0</div>
+      <div class="rating-label">Across all Google Reviews</div>
+    </div>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card reveal">
+      <div class="rc-stars">★★★★★</div>
+      <p class="rc-text">"The stitching was extremely well done with such fine finesse. Truly bespoke. Simran and her team keep a close connect throughout — professional and friendly."</p>
+      <div class="rc-footer"><span class="rc-name">Verified Client</span><span class="rc-date">3 months ago</span></div>
+    </div>
+    <div class="review-card review-featured reveal delay-1">
+      <div class="rc-stars">★★★★★</div>
+      <p class="rc-text">"Amazing work — from design thoughts to stitching to trials, everything was smooth and professionally handled. Wish I could rate more than 5 stars, because Simran deserves it."</p>
+      <div class="rc-footer"><span class="rc-name">VasavDutta Agarwal</span><span class="rc-date">5 months ago</span></div>
+    </div>
+    <div class="review-card reveal delay-2">
+      <div class="rc-stars">★★★★★</div>
+      <p class="rc-text">"Simran really helped me get my dream outfit. I got a corset blouse with a drape saree — it looked absolutely amazing. 100% recommended."</p>
+      <div class="rc-footer"><span class="rc-name">Ashna Kohli</span><span class="rc-date">3 months ago</span></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="rc-stars">★★★★★</div>
+      <p class="rc-text">"The fitting was perfect in one go. Simran is a good communicator and deals with her customers with utmost respect and enthusiasm. Totally recommend."</p>
+      <div class="rc-footer"><span class="rc-name">Neha Sharma</span><span class="rc-date">5 months ago</span></div>
+    </div>
+    <div class="review-card reveal delay-1">
+      <div class="rc-stars">★★★★★</div>
+      <p class="rc-text">"Got my blouse stitched for a wedding — it turned out exactly how I wanted. Fitting, detailing, and finish were all perfect. You can trust them with even complex styles."</p>
+      <div class="rc-footer"><span class="rc-name">Michal Washington</span><span class="rc-date">5 months ago</span></div>
+    </div>
+    <div class="review-card reveal delay-2">
+      <div class="rc-stars">★★★★★</div>
+      <p class="rc-text">"Simran assisted me in converting a saree into a ready-to-wear style. Her suggestions elevated the final look and the fitting was comfortable and precise."</p>
+      <div class="rc-footer"><span class="rc-name">D A · Local Guide</span><span class="rc-date">3 months ago</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING FORM -->
+<section class="booking-section" id="booking">
+  <div class="booking-inner">
+    <div class="booking-left reveal">
+      <p class="eyebrow light">Reserve Your Slot</p>
+      <h2 class="section-title light">Book an<br><em>appointment.</em></h2>
+      <p class="booking-note">Fill in the form and we will send you a WhatsApp confirmation. Walk-ins welcome too!</p>
+      <div class="booking-info-cards">
+        <div class="bic">
+          <svg viewBox="0 0 24 24" width="16" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <div>
+            <p class="bic-label">Address</p>
+            <p class="bic-val">H. No. 1130, Basement, Sarswati Kunj II,<br>Wazirabad, Sector 52, Gurugram 122003</p>
+          </div>
+        </div>
+        <div class="bic">
+          <svg viewBox="0 0 24 24" width="16" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <div>
+            <p class="bic-label">Phone</p>
+            <p class="bic-val">+91 97170 97850</p>
+          </div>
+        </div>
+        <div class="bic">
+          <svg viewBox="0 0 24 24" width="16" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+          <div>
+            <p class="bic-label">Hours</p>
+            <p class="bic-val">Monday – Saturday, 10:00 AM – 7:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="booking-right reveal delay-2">
+      <div class="form-card" id="bookingForm">
+        <h3 class="form-title">Appointment Request</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" id="bName" placeholder="Your name" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" id="bPhone" placeholder="+91 00000 00000" autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Service Required *</label>
+          <select id="bService">
+            <option value="">Select a service…</option>
+            <option>Bridal Blouse</option>
+            <option>Corset Blouse</option>
+            <option>Salwar Suit</option>
+            <option>Lehenga</option>
+            <option>Saree Conversion</option>
+            <option>Dress / Gown</option>
+            <option>Pheran Style</option>
+            <option>Style Consultation</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Preferred Date *</label>
+            <input type="date" id="bDate">
+          </div>
+          <div class="form-group">
+            <label>Preferred Time *</label>
+            <select id="bTime">
+              <option value="">Select a time…</option>
+              <option>10:00 AM</option>
+              <option>11:00 AM</option>
+              <option>12:00 PM</option>
+              <option>01:00 PM</option>
+              <option>02:00 PM</option>
+              <option>03:00 PM</option>
+              <option>04:00 PM</option>
+              <option>05:00 PM</option>
+              <option>06:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Additional Notes</label>
+          <textarea id="bNotes" placeholder="Reference images, fabric preferences, occasion details…" rows="3"></textarea>
+        </div>
+        <button class="btn-submit" id="bookingSubmit" onclick="submitBooking()">
+          <span id="bookingBtnText">Request Appointment</span>
+          <div class="btn-loader hidden" id="bookingLoader"></div>
+        </button>
+        <div class="form-result hidden" id="bookingResult"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / ENQUIRY -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="contact-left reveal">
+      <p class="eyebrow">Quick Enquiry</p>
+      <h2 class="section-title reveal delay-1">Have a question?<br><em>Let's talk.</em></h2>
+      <p class="about-body" style="margin-top:1.5rem;">Send us a quick message and we will get back to you on WhatsApp. No waiting, no email chains.</p>
+      <a href="/whatsapp" target="_blank" class="btn-wa-large">
+        <svg viewBox="0 0 24 24" width="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chat on WhatsApp
+      </a>
+    </div>
+    <div class="contact-right reveal delay-2">
+      <div class="form-card">
+        <h3 class="form-title">Send a Message</h3>
+        <div class="form-group">
+          <label>Your Name *</label>
+          <input type="text" id="cName" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="tel" id="cPhone" placeholder="+91 00000 00000">
+        </div>
+        <div class="form-group">
+          <label>Message *</label>
+          <textarea id="cMessage" placeholder="What are you looking to get made? Tell us a little about your requirements…" rows="4"></textarea>
+        </div>
+        <button class="btn-submit" id="contactSubmit" onclick="submitEnquiry()">
+          <span id="contactBtnText">Send Enquiry</span>
+          <div class="btn-loader hidden" id="contactLoader"></div>
+        </button>
+        <div class="form-result hidden" id="contactResult"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAP EMBED -->
+  <div class="map-section reveal">
+    <div class="map-label">
+      <svg viewBox="0 0 24 24" width="14" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+      H. No. 1130, Basement, Sarswati Kunj II, Wazirabad, Sector 52, Gurugram 122003
+    </div>
+    <div class="map-frame">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.6!2d77.0741!3d28.4500!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDI3JzAwLjAiTiA3N8KwMDQnMjYuNiJF!5e0!3m2!1sen!2sin!4v1699999999999!5m2!1sen!2sin"
+        width="100%" height="320" style="border:0; display:block;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <p class="footer-logo">Sequence</p>
+      <p class="footer-tagline">The Fashion Boutique</p>
+      <p class="footer-addr">Sector 52, Gurugram, Haryana 122003</p>
+    </div>
+    <div class="footer-links-col">
+      <p class="footer-col-head">Navigate</p>
+      <ul>
+        <li><a href="#services" data-scroll>Services</a></li>
+        <li><a href="#about" data-scroll>About</a></li>
+        <li><a href="#process" data-scroll>Process</a></li>
+        <li><a href="#reviews" data-scroll>Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-links-col">
+      <p class="footer-col-head">Connect</p>
+      <ul>
+        <li><a href="tel:+919717097850">+91 97170 97850</a></li>
+        <li><a href="/whatsapp" target="_blank">WhatsApp</a></li>
+        <li><a href="#booking" data-scroll>Book Appointment</a></li>
+        <li><a href="#contact" data-scroll>Send Enquiry</a></li>
+      </ul>
+    </div>
+    <div class="footer-links-col">
+      <p class="footer-col-head">Hours</p>
+      <ul>
+        <li>Monday – Saturday</li>
+        <li>10:00 AM – 7:00 PM</li>
+        <li style="margin-top:0.5rem; opacity:0.4;">Sunday: Closed</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Sequence — The Fashion Boutique. All rights reserved.</p>
+    <p>Gurugram, Haryana, India</p>
+  </div>
+</footer>
+
+<!-- FLOATING WA BUTTON -->
+<a href="/whatsapp" target="_blank" class="wa-float" title="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script src="/js/main.js"></script>
+</body>
+</html>
