@@ -10,7 +10,7 @@ const PORT = process.env.PORT || 3000;
 app.use(helmet({ contentSecurityPolicy: false }));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(__dirname));
 
 // Rate limiting for form endpoints
 const formLimiter = rateLimit({
@@ -126,7 +126,7 @@ app.get('/whatsapp', (req, res) => {
 
 // Serve main HTML
 app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'index.html'));
+  res.sendFile(path.join(__dirname, 'index.html'));
 });
 
 // ── Start ──────────────────────────────────────────────────────────────────
